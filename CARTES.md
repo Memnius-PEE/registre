@@ -1,6 +1,6 @@
 # Toutes les cartes des projets Memnius
 
-_Généré le 2026-12-06T10:31:11+00:00 à partir du `registre/index.json` de chaque projet. Ne pas éditer. Vue par projet : [REGISTRE.md](REGISTRE.md). Chercher un mot dans toutes les cartes : recherche de code GitHub `org:Memnius-PEE path:registre/ le-mot`._
+_Généré le 2026-12-07T11:43:36+00:00 à partir du `registre/index.json` de chaque projet. Ne pas éditer. Vue par projet : [REGISTRE.md](REGISTRE.md). Chercher un mot dans toutes les cartes : recherche de code GitHub `org:Memnius-PEE path:registre/ le-mot`._
 
 ## Décisions (9)
 
